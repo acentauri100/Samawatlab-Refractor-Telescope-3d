@@ -1,0 +1,17 @@
+﻿Tes,D,F,Okuler,Bukaan efektif,Perbesaran,Pupil,Rasio fokus,L tabung,Langkah perlu,Selisih,Di dalam langkah,Status
+Standar,80,600,25,80,24,3.3333333,7.5,400,25,0,true,PASS
+Okuler 10,80,600,10,80,60,1.3333333,7.5,400,25,0,true,PASS
+Okuler 6,80,600,6,80,100,0.8,7.5,400,25,0,true,PASS
+Masker 60,80,600,25,60,24,2.5,10,400,25,0,true,PASS
+Ø100,100,600,25,100,24,4.1666667,6,400,25,0,true,PASS
+F800,80,800,25,80,32,2.5,10,600,25,0,true,PASS
+Kaca 87 dan pipa 95 manual,80,600,25,80,24,3.3333333,7.5,400,25,0,true,PASS
+Lurus auto,80,600,25,80,24,3.3333333,7.5,480,25,0,true,PASS
+Lurus pada tabung lama,80,600,25,80,24,3.3333333,7.5,400,105,-55,false,PASS
+BFL terukur dan offset,80,600,25,80,24,3.3333333,7.5,385,25,0,true,PASS
+Tabung plus 25,80,600,25,80,24,3.3333333,7.5,425,0,0,true,PASS
+Tabung minus 25,80,600,25,80,24,3.3333333,7.5,375,50,0,true,PASS
+Tabung kepanjangan,80,600,25,80,24,3.3333333,7.5,450,-25,25,false,PASS
+Tabung kependekan,80,600,25,80,24,3.3333333,7.5,350,75,-25,false,PASS
+Diagonal 2 inci,80,600,25,80,24,3.3333333,7.5,370,25,0,true,PASS
+Focuser lain,80,600,25,80,24,3.3333333,7.5,383,30,0,true,PASS

@@ -1,0 +1,23 @@
+project:
+  name: SamawatLab Refraktor R2
+  research_owner: Muhammad Thoyfur / SamawatLab
+  purpose: Simulasi tabung optik untuk pengamatan visual malam dan rancangan komponen lepas pasang
+  target_accuracy: null
+  status: prototipe digital
+model:
+  geometry: OTA akromat, dua elemen, berkas paraaksial, diagonal cermin lepas 90 derajat, okuler serta kepala altazimut atau ekuatorial
+  coordinates: s positif ke belakang, titik nol vertex belakang objektif, z lokal 3D = -s
+  time: tidak memakai efemeris
+  mounts: [az, eq]
+  default_angles_deg: {azimuth: 235, altitude: 31, ra_relative: -51, dec_relative: -64}
+  inputs_location: lintang hanya untuk posisi sumbu mekanis EQ
+mechanical:
+  default_mm: {bukaan: 80, F: 600, BFL: 595, e: 25, OD: 90, ID: 86, panjang: 400, diagonal: 80}
+  printer_bed_mm: [220,220]
+  method: komponen FDM, tabung potong, modul optik dan tumpuan beli
+  physical_validation: false
+outputs:
+  standalone_html: true
+  github_pages: true
+  public_deployment: false
+  geometry: [STL, STEP, SCAD, GLB, SVG, CSV, JSON]

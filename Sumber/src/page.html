@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5"><meta name="theme-color" content="#132334"><title>Refraktor • SamawatLab Instrument Studio</title>
+<style>/*STYLE*/</style></head><body>
+<header>
+<div class="logo"><svg width="43" height="43" viewBox="0 0 46 46" fill="none"><circle cx="23" cy="23" r="15" stroke="#f7f8ff" stroke-width="2"/><ellipse rx="23" ry="7" cx="23" cy="23" transform="rotate(-32 23 23)" stroke="#ffac53" stroke-width="2.4"/><path d="m22 9 1.8 5.3L29 16l-5.2 1.7L22 23l-1.7-5.3L15 16l5.3-1.7z" fill="#fff"/><circle cx="35" cy="12" r="3" fill="#ffac53"/></svg><div><b>Samawat<span>Lab</span></b><small>INSTRUMENT STUDIO</small></div></div>
+<div class="product">Refraktor <em>R2</em></div>
+<div class="spacer"></div><button id="help" data-ico="book" aria-label="Buka petunjuk"><span>Panduan</span></button><button id="save" data-ico="download">Ekspor</button>
+</header>
+<main>
+<section id="stage">
+<div class="head"><div><div class="kicker">REFRAKTOR AKROMAT</div><h1 id="title">80 / 600 <small>mm</small></h1></div>
+<div id="mode"><button data-path="diag">Diagonal 90°</button><button data-path="straight">Lurus</button></div></div>
+<div id="area" tabindex="0"><div class="markers"></div><div id="loading">Menyiapkan model 3D…</div></div>
+<div class="toolbar"><button id="home" data-ico="home" title="Sudut awal"></button><button id="fit" data-ico="fit" title="Paskan model"></button><button id="zoomIn" data-ico="plus" title="Perbesar"></button><button id="zoomOut" data-ico="minus" title="Perkecil"></button><button id="full" data-ico="full" title="Perluas layar"></button></div>
+<div class="views" id="views"><button data-scope="ota" title="Tabung optik">OTA</button><button data-scope="all" data-combined="az" aria-label="OTA dan altazimut"><span>OTA + </span>AZ</button><button data-scope="all" data-combined="eq" aria-label="OTA dan ekuatorial"><span>OTA + </span>EQ</button><button data-scope="mount">Dudukan</button></div>
+<div class="quick"><button id="labels" title="Nama bagian" data-ico="tag">Label</button><button id="rays" title="Jalur cahaya" data-ico="sun">Sinar</button><button id="night" data-ico="moon" title="Tema pengamatan"></button></div>
+<div class="hint" id="hint">Geser untuk memutar · Cubit atau gulir untuk zoom · Ketuk bagian untuk memeriksa</div>
+<div id="status"></div><div id="float"></div>
+</section>
+<aside><nav id="tabs"><button data-tab="optics" data-ico="sun">Optik</button><button data-tab="build" data-ico="layers">Rakit</button><button data-tab="design" data-ico="tune">Ukuran</button><button data-tab="parts" data-ico="list">Komponen</button></nav><div id="panel"></div></aside>
+</main>
+<dialog id="modal"><div class="dhead"><h2 id="modalTitle"></h2><button id="close" data-ico="close" aria-label="Tutup"></button></div><div id="content"></div></dialog>
+<input type="file" accept=".json,application/json" id="load" hidden>
+<div role="status" id="toast"></div>
+<script>/*CODE*/</script></body></html>

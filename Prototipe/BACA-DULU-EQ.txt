@@ -1,0 +1,20 @@
+SAMAWATLAB INSTRUMENT STUDIO  /  REFRAKTOR R2  /  80–600
+Muhammad Thoyfur / SamawatLab. Semua panjang dalam mm. Prototipe digital untuk langit malam. Jangan arahkan teleskop atau pembidik ke Matahari.
+Buka Komponen-EQ.csv dengan UTF-8 pemisah titik koma. Kode P dapat dicetak sebagai prototipe. Angka x1 pada nama berarti satu salinan. STL dalam mm. OpenSCAD memakai dimensi aktif. Gunakan SVG penampang untuk inspeksi, bukan sebagai profil produksi. Posisi.csv mengikuti s positif sepanjang tabung ke arah okuler.
+Dudukan ekuatorial, RA mekanis -51°, DEC mekanis -64°. E01 dan kepala beserta sistem pemberat. Periksa kelengkapan paket pembelian. Dudukan dan penjepit logam adalah ilustrasi, gunakan unit pabrikan.
+Pipa luar 90, dalam 86, panjang 400. Panjang usulan untuk posisi tengah 400.
+EFL 600. BFL 595. Tabung dimulai 12 mm setelah vertex belakang objektif. Tinggi minimum focuser termasuk adaptor 78, langkah penuh 50, jalur tambahan 80 dan offset okuler 0. Langkah diperlukan 25. Fokus nominal dalam rentang.
+Okuler 25, perbesaran nominal 24×, pupil 3,33 dan bidang perkiraan 2,08°.
+BFL diperkirakan dari EFL dikurangi 5 mm. Ukur BFL aktual sebelum memotong tabung.
+Cetak P09 dulu. Verifikasi kalibrasi X dan Y, pilot serta kelonggaran. Cek dimensi kaca, tebal, flange dan ulir terhadap bagian aktual. Verifikasi fokus dengan jig sebelum memotong tabung. Gunakan kaca tiruan sebelum membawa beban. P04 dan P10 saling menggantikan. P10 hanya diperlukan untuk eksperimen masker.
+T01  Tabung dan baffle — Pastikan kedua ujung siku. Pasang tiga sekat hitam dari bukaan terbesar ke terkecil menuju focuser. Ukur posisi dari bibir depan.
+P01  Sel objektif — Coba soket sebelum mengebor. Masukkan tabung sejauh 24 mm. Uji penahan lensa dengan pengganti kaca.
+O01  Lensa dan penahan — Dudukkan set akromat sesuai tanda pabrik. Gunakan bantalan tepi dan enam baut penahan tanpa memberi tekanan pada kaca.
+P03  Tudung embun — Pasang di luar sel dan pastikan kepala baut bebas. Tutup debu digunakan saat penyimpanan.
+T02  Focuser — Pasang adaptor belakang dan unit focuser. Periksa gerak drawtube dan kelurusan sumbunya.
+O02  Diagonal cermin — Masukkan hidung diagonal pada drawtube dan kunci. Tahan unit saat mengubah orientasi. Cermin menghadap berkas pada sudut 45°.
+O04  Okuler — Pasang barrel okuler dan kunci. Awali dengan perbesaran rendah. Periksa sisa langkah masuk dan keluar.
+T05  Ring, rel dan pembidik — Pasang kedua cincin logam serta rel. Tambahkan pembidik bila diperlukan. Uji dengan beban tiruan sebelum membawa optik.
+E01  Dudukan ekuatorial — Bentangkan tripod dan pasang kepala logam dengan kedua sumbu terkunci. Tahan pemberat dan pasang stopper sebelum memuat tabung.
+T06  Gabungkan dan uji — Jepit rel ke sadel, kunci dan pasang pengaman. Seimbangkan DEC dengan menggeser tabung, kemudian RA dengan pemberat sambil menopang alat.
+Pasang atau bongkar hanya antarmuka luar unit komersial. Ilustrasi bagian dalam untuk pengenalan. Periksa kapasitas kepala dan kunci mekanis.

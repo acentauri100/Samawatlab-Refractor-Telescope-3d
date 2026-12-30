@@ -1,0 +1,12 @@
+PASS kit/Prototipe/Geometri-optik.svg: 868.0 × 399.0 mm, viewBox [0.0, 0.0, 868.0, 399.0]
+PASS kit/Prototipe/Irisan-cek/P01_Sel_objektif_x1.svg: 190.0 × 158.0 mm, viewBox [0.0, 0.0, 190.0, 158.0]
+PASS kit/Prototipe/Irisan-cek/P02_Cincin_penahan_lensa_x1.svg: 190.0 × 158.0 mm, viewBox [0.0, 0.0, 190.0, 158.0]
+PASS kit/Prototipe/Irisan-cek/P03_Tudung_embun_x1.svg: 190.0 × 165.0 mm, viewBox [0.0, 0.0, 190.0, 165.0]
+PASS kit/Prototipe/Irisan-cek/P04_Tutup_debu_x1.svg: 190.0 × 171.0 mm, viewBox [0.0, 0.0, 190.0, 171.0]
+PASS kit/Prototipe/Irisan-cek/P05_Baffle_1_x1.svg: 190.0 × 140.0 mm, viewBox [0.0, 0.0, 190.0, 140.0]
+PASS kit/Prototipe/Irisan-cek/P06_Baffle_2_x1.svg: 190.0 × 140.0 mm, viewBox [0.0, 0.0, 190.0, 140.0]
+PASS kit/Prototipe/Irisan-cek/P07_Baffle_3_x1.svg: 190.0 × 140.0 mm, viewBox [0.0, 0.0, 190.0, 140.0]
+PASS kit/Prototipe/Irisan-cek/P08_Adaptor_focuser_x1.svg: 190.0 × 154.0 mm, viewBox [0.0, 0.0, 190.0, 154.0]
+PASS kit/Prototipe/Irisan-cek/P09_Kupon_toleransi_x1.svg: 190.0 × 120.0 mm, viewBox [0.0, 0.0, 190.0, 120.0]
+PASS kit/Prototipe/Irisan-cek/P10_Masker_bukaan_x1.svg: 190.0 × 171.0 mm, viewBox [0.0, 0.0, 190.0, 171.0]
+Page-unit/XML check only. Geometry, text layout, print, and Corel import NOT verified.

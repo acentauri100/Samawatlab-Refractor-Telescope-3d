@@ -1,0 +1,24 @@
+﻿ID,Gate,Test,Input_or_sample,Independent_expected,Actual,Error_unit,Tolerance,Status,Evidence,Notes
+SRC1,G0,Identitas dan datum,"EFL, BFL, okuler",Pangkal ukur jelas,Pangkal berbeda,,,PASS,algorithm-register.csv,Basis OTA R1.
+OPT1,G1,Optik dan fokus,16 skenario,16 sesuai,16 sesuai,,1e−7,PASS,uji-optik.csv,Basis OTA R1.
+OPT2,G1,Batas OD otomatis,"D=50, dinding 1,4",OD ≥60,59 pada uji awal,,,FIXED,,Basis OTA R1. Ditambahkan batas bawah 60
+OPT2R,G1,Batas OD uji ulang,"D=50, dinding 1,4",60,60,,,PASS,"pemeriksaan-STL.csv, set8",Basis OTA R1.
+OPT3,G1,Penolakan,15 parameter dan 2 JSON tidak valid,17 ditolak,17 ditolak,,,PASS,Uji Node,Basis OTA R1.
+GEO1,G2,Bidang cermin,Pemeriksaan visual awal,Sinar mengenai bidang,Offset titik tumbuk diperbaiki,,,FIXED,,Basis OTA R1. Pembilang perpotongan harus mencakup komponen melintang
+GEO1R,G2,Refleksi vektor dan fokus,6 rotasi × 3 langkah × 8 sinar,144 sesuai,2.574675893923972e-13,,1e−8,PASS,pantulan.csv,Basis OTA R1.
+GEO2,G2,Posisi P01 dan P08,Datum geometri lokal,Tiap sel di bidang acuan,Offset ganda dibuang,,,FIXED,,Basis OTA R1.
+GEO2R,G2,Irisan model nominal,90 pasangan,0 volume di atas ambang,0 melebihi,,"0,001 mm³",PASS,interferensi-OTA.csv,"Basis OTA R1. STL selain kupon, P04 atau P10, tepi kaca, dua pad, T01 dan amplop T03. Tanpa sekrup dan EQ."
+CAD1,G3,STL,11 set × 10 komponen,110 solid tunggal tertutup,110 sesuai,,"Deviasi kotak batas <0,0001 mm",PASS,pemeriksaan-STL.csv,Basis OTA R1.
+CAD2,G3,STEP dan SCAD,10 setiap format standar,Solid valid,"10 STEP dibuka ulang, 10 SCAD dirender",,,PASS,volume-CAD.csv,Basis OTA R1. Perbedaan volume karena diskretisasi lingkaran
+CAD3,G3,SVG,11 berkas,mm dan viewBox konsisten,11 sesuai,,,PASS,ukuran-SVG.txt,Basis OTA R1.
+AZ1,G2,Vektor arah,12 azimut × 7 elevasi,Arah analitik,6.340063644089189e-16,,1e−10,PASS,arah-altazimut.csv,
+AZ2,G2,Pertemuan rel dengan sadel AZ,84 pose,Datum berhimpit,1.1826121506505554e-13,,1e−8 mm,PASS,arah-altazimut.csv,Model digital saja
+AZ3,G2,Kontinuitas OTA,"R1 dan R2, 10 STL, 10 SCAD",Sama,20 bentuk identik,,,PASS,Pemeriksaan biner dan teks,Abaikan tajuk STL dan komentar SCAD
+UI1,G4,Tata letak offline,"320×665, 360×810, 390×844, 880×426, 1024×768, 1390×820",4 panel per layar,24 sesuai,,Overflow ≤2 px,PASS,uji-browser.txt,
+UI2,G4,Dua pilihan dudukan,AZ dan EQ,"Ganti kepala, gabung, lepas, urai, isolasi",Sesuai,,,PASS,uji-browser.txt,"Uji animasi menunggu status akhir, tanpa tenggat 1,25 detik pada GPU perangkat lunak"
+UI3,G4,Simpan dan pulihkan,JSON R1 dan R2,Migrasi ke EQ dan muat ulang AZ,Sesuai,,,PASS,uji-browser.txt,
+OUT1,G5,GLB,Kepala dan rakitan × 2,"7 kode per kepala, sesuai pilihan",4 berkas lolos,,,PASS,uji-browser.txt,
+OUT2,G5,CSV dan ZIP,AZ serta EQ,27 OTA dan 7 dudukan,34 baris per pilihan,,,PASS,uji-browser.txt,
+OUT3,G5,Lembar cetak,Dua HTML dan PDF gabungan,6 halaman tiap opsi dan 7 gabungan,Sesuai,,,PASS,Dokumen/Lembar-rakit-AZ-EQ.pdf,
+PHY1,G6,Pengujian fisik,"Dudukan, klem, pengaman, tripod",Tahan beban dan bebas benturan,Belum diuji,,,NOT RUN,,
+PHY2,G6,Pengujian fisik,Ketelitian arah dan optik,Sesuai pengukuran nyata,Belum diuji,,,NOT RUN,,

@@ -1,0 +1,29 @@
+Refraktor R2 · Chromium 158, mode offline dengan WebGL perangkat lunak.
+
+16 skenario optik, enam preset, 15 parameter tidak sah dan dua JSON tidak sah lolos uji.
+Pilihan AZ dan EQ, JSON R2, migrasi dari R1, kode komponen dan tujuh batas masukan dudukan lolos uji.
+1392712
+Pembuatan ulang HTML identik
+
+ready 1 []
+Cardinal + zenith + rail checks 84
+Assembly steps, isolation, hiding, EQ and AZ component filters OK
+Head swap: custom optics and independent angles retained
+JSON R1 EQ import and R2 AZ round trip OK
+6 screen sizes x 4 panels OK; errors []
+
+ready 1 []
+Exported Refraktor-80-600-AZ.glb 4865036
+Exported Lembar-rakit-AZ.html 323350
+Exported AZ.zip 220314
+Exported Dudukan-AZ.glb 719400
+CAD/GLB/assembly AZ OK
+Exported Refraktor-80-600-EQ.glb 4781184
+Exported Lembar-rakit-EQ.html 325305
+Exported EQ.zip 220119
+Exported Dudukan-EQ.glb 633048
+CAD/GLB/assembly EQ OK
+Release UI tests passed
+Printed pages [[1119, 129], [1119, 229], [1119, 180], [1119, 246], [1119, 246], [1119, 246], [1119, 164]]
+
+Angka halaman cetak menunjukkan tinggi dan jarak bebas sebelum kaki halaman dalam piksel CSS.
